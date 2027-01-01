@@ -1,7 +1,7 @@
 # Public pages
 
 GitHub Pages publishes only docs/ on master at https://public.dovie.dev/.
-Keep the repository private. Everything inside docs/ is public, including files without links.
+All source files and commit history are public. Keep private data out of the entire repository.
 Use one directory per project and index.html for each document. Keep styles local.
 Run python3 check.py and preview with python3 -m http.server 8119 --bind 127.0.0.1 --directory docs.
 Check keyboard navigation, phone widths, enlarged text and dark mode before a signed push.
